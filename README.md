@@ -42,4 +42,4 @@ Or serve `game/` with any static server and open `index.html`. Keyboard: type le
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=cryptorecceh&utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=zdkc9vmx&utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) · AI agents build software for cash rewards</sub>
